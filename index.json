@@ -1,0 +1,24 @@
+{
+    "name": "MineP2P Plugin Store",
+    "version": "1.0.0",
+    "plugins": [
+        {
+            "name": "welcome",
+            "version": "1.0.0",
+            "description": "自动欢迎新用户并响应消息",
+            "author": "Vexify"
+        },
+        {
+            "name": "dice",
+            "version": "1.0.0",
+            "description": "掷骰子游戏",
+            "author": "Vexify"
+        },
+        {
+            "name": "translate",
+            "version": "1.0.0",
+            "description": "简单翻译功能",
+            "author": "Vexify"
+        }
+    ]
+}
